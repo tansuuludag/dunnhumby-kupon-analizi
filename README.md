@@ -6,6 +6,8 @@ Bir market zincirinde kuponların çoğu kullanılmıyor. Bu projede **doğru ha
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tansuuludag/dunnhumby-kupon-analizi/blob/main/notebooks/dunnhumby_kupon_analizi.ipynb)
 
+📄 [Sunumun tamamı (PDF)](docs/DunnHummby_BI.pdf)
+
 ## Öne çıkan sonuçlar
 
 | | |
@@ -16,6 +18,10 @@ Bir market zincirinde kuponların çoğu kullanılmıyor. Bu projede **doğru ha
 | Hipotez testleri | 12 birincil testten 9'unda H0 reddedildi (Benjamini-Hochberg, α = 0,05) |
 | En güçlü ürün birlikteliği | Makarna ve sos, beklenenden **9,8 kat** sık birlikte alınıyor |
 | Kuponun geri dönüşe etkisi | %29,9'a karşı %23,0; fark anlamlı değil (z = 1,36, p ≈ 0,17) |
+
+![Kupon yanıt modeli](docs/images/model.png)
+![Birliktelik analizi](docs/images/birliktelik.png)
+![Öneri](docs/images/oneri.png)
 
 ## Veri
 [Dunnhumby – The Complete Journey](https://www.dunnhumby.com/source-files/): 2.500 hanenin iki yıllık alışverişi, 8 tablo (işlemler, ürünler, kampanyalar, kuponlar, demografi).
